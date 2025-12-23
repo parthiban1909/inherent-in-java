@@ -1,0 +1,70 @@
+class Cars{
+    void  display()
+    {
+        System.out.println("Cars company");
+
+}
+}
+class Audi extends Cars{
+    void  display(){
+        System.out.println("Audi company was started at July at 1960");
+        System.out.println("Audi company  net worth is $82.99 billon");
+        System.out.println("Audi company  founder August Horch");
+        System.out.println("Audi company  current CEO:Gernot Döllner");
+       System.out.println("---------------------\n");
+         
+}
+}
+ class Bmw extends Cars{
+  void display(){
+  System.out.println("Bmw company was started March 7 at 1916 ");  
+   System.out.println("Bmw company  net worth is $67.99 billon");
+   System.out.println("Bmw company  founder Karl Rapp and Gustav Otto");
+    System.out.println("Bmw company  current CEO:Oliver Zipse");
+ System.out.println("---------------------\n");
+        
+ }
+ }
+ class  Tata extends Cars{
+    void display(){
+    
+     System.out.println("Tata company was started at 1868 "); 
+     System.out.println("Tata company  net worth is $446 billon");
+       System.out.println("Tata company  founder Natarajan Chandrasekaran");
+        System.out.println("Tata company  current CEO:Gernot Döllner");
+        System.out.println("---------------------\n");
+        
+ }
+ }
+
+
+class Ford extends Cars{
+    void display() 
+    {
+    System.out.println("Ford company  started at 16 June at 1960");
+      System.out.println("Ford company  net worth is $45 billon");
+  System.out.println("Ford company  founder Bill Ford");
+        System.out.println("Ford company  current CEO:James  D. Farley, J");
+System.out.println("---------------------\n");
+        
+ }
+ }
+
+public class Main{
+    public  static void main(String[]args){
+       Cars myFord=new Ford();
+        myFord.display();
+
+       Cars myTata=new Tata();
+       myTata.display();
+
+       Cars myBmw=new Bmw();
+       myBmw.display();
+
+       
+       Cars myAudi=new Audi();
+       myAudi.display();
+
+    
+    }
+}
